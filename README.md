@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/29%20Certifications-0e75b6?style=for-the-badge" alt="29 Certifications" />
+  <img src="https://img.shields.io/badge/29%20Certifications-0e75b6?style=for-the-badge" alt="30 Certifications" />
   <img src="https://img.shields.io/badge/150%2B%20LeetCode%20Problems-FFA116?style=for-the-badge" alt="150+ LeetCode Problems" />
   <img src="https://img.shields.io/badge/400%2B%20CodeChef%20Problems-5B4638?style=for-the-badge" alt="400+ CodeChef Problems" />
   <img src="https://img.shields.io/badge/EAMCET%20Rank-28%2C686-6C63FF?style=for-the-badge" alt="EAMCET Rank 28,686" />
